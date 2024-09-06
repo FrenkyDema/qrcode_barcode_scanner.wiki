@@ -1,22 +1,23 @@
-Welcome to the **QRCode & Barcode Scanner** package documentation! This package provides a flexible and easy-to-use interface to scan QR codes and barcodes using Flutter. It leverages keyboard input to read and process scanned data.
+Welcome to the documentation for the `qrcode_barcode_scanner` Flutter plugin. This plugin allows you to handle barcode and QR code scanning by capturing and processing keyboard input.
 
-### Key Features
+### Table of Contents
 
-- **Real-time Scanning**: Automatically processes keyboard input to detect scanned codes without the need for manual input.
-- **Configurable Actions**: Easily configure callback actions for scanned codes.
-- **Debounce Handling**: Ensures the accurate collection of scanned data by managing input delays.
+- **[Setup](./Setup)**: Learn how to install and configure the plugin.
+- **[Usage](./Usage)**: A detailed guide on how to integrate and use the plugin in your project.
+- **[Features](./Features)**: Learn about the key features of this plugin, including how it works under the hood.
+- **[Examples](./Examples)**: Explore code examples to understand how to implement the plugin effectively.
+  
+### Overview
 
-### Getting Started
+The `qrcode_barcode_scanner` plugin captures input from barcode and QR code scanners connected as virtual keyboards. It listens for key events and processes them as a complete scanned code, allowing you to easily integrate scanning functionality into any Flutter app.
 
-To start using the **QRCode & Barcode Scanner**, you can follow the instructions in our **[Getting Started](Getting-Started)** page, which provides detailed setup and installation steps.
+This plugin provides:
 
-### Documentation Sections
+- **Easy Setup**: Get started in minutes with simple installation and integration.
+- **Event Handling**: Automatically captures keyboard events and interprets them as barcodes or QR codes.
+- **Text Input Handling**: Automatically disables the scanner while text fields are focused to prevent conflicts.
+- **Real-Time Scanning**: Capture and display scanned codes instantly within your Flutter app.
 
-Below are the key sections of our documentation, where you can dive deeper into various aspects of the package:
+---
 
-- **[Widgets](#widgets)**: Explore the available widgets provided by the package, such as the barcode scanner widget and its configuration.
-- **[Usage](#usage)**: Learn how to integrate the scanner in your app and handle scanned codes.
-- **[Examples](Examples)**: See live examples and code snippets to help you quickly get up and running.
-- **[Changelog](Changelog.md)**: Stay updated with the latest changes and improvements.
-- **[Contributing](Contributing.md)**: Learn how to contribute to the project and collaborate with other developers.
-- **[FAQ](FAQ)**: Frequently asked questions and troubleshooting tips.
+Let me know if you'd like any further changes or improvements!
