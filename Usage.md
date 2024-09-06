@@ -9,7 +9,7 @@ dependencies:
   qrcode_barcode_scanner: ^<latest_version>
 ```
 
-Replace `<latest_version>` with the latest version of the package available on [pub.dev](https://pub.dev/).
+Replace `<latest_version>` with the latest version of the package available on [pub.dev](https://pub.dev/packages/qrcode_barcode_scanner).
 
 Then, run the following command in your terminal to fetch the dependencies:
 
